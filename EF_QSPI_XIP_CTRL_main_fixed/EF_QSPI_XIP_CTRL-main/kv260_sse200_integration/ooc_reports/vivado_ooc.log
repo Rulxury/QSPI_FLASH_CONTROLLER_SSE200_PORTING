@@ -1,0 +1,403 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Dec 22 11:14:16 2026
+# Process ID         : 23564
+# Current directory  : C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed
+# Command line       : vivado.exe -mode batch -nojournal -log C:\Users\rulxu\Downloads\EF_QSPI_XIP_CTRL_main_fixed\EF_QSPI_XIP_CTRL-main\kv260_sse200_integration\ooc_reports\vivado_ooc.log -source C:\Users\rulxu\Downloads\EF_QSPI_XIP_CTRL_main_fixed\EF_QSPI_XIP_CTRL-main\kv260_sse200_integration\scripts\ooc_synth_qspi_wrapper.tcl
+# Log file           : C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/kv260_sse200_integration/ooc_reports/vivado_ooc.log
+# Journal file       : 
+# Running On         : F16
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13650HX
+# CPU Frequency      : 2803 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 16777 MB
+# Swap memory        : 11811 MB
+# Total Virtual      : 28588 MB
+# Available Virtual  : 11056 MB
+#-----------------------------------------------------------
+source {C:\Users\rulxu\Downloads\EF_QSPI_XIP_CTRL_main_fixed\EF_QSPI_XIP_CTRL-main\kv260_sse200_integration\scripts\ooc_synth_qspi_wrapper.tcl}
+# set script_dir [file dirname [file normalize [info script]]]
+# set pkg_dir    [file normalize [file join $script_dir ..]]
+# set repo_dir   [file normalize [file join $pkg_dir ..]]
+# set out_dir    [file join $pkg_dir ooc_reports]
+# file mkdir $out_dir
+# set part_name  "xck26-sfvc784-2LV-c"
+# puts "=== OOC Synthesis: qspi_xip_kv260_wrapper on $part_name ==="
+=== OOC Synthesis: qspi_xip_kv260_wrapper on xck26-sfvc784-2LV-c ===
+# read_verilog [list \
+#     [file join $repo_dir hdl rtl DMC.v] \
+#     [file join $repo_dir hdl rtl EF_QSPI_XIP_CTRL.v] \
+#     [file join $repo_dir hdl rtl bus_wrappers EF_QSPI_XIP_CTRL_AHBL.v] \
+#     [file join $pkg_dir  rtl qspi_xip_kv260_wrapper.v] \
+# ]
+# read_xdc [file join $pkg_dir constraints qspi_xip_timing_ooc.xdc]
+# synth_design \
+#     -top qspi_xip_kv260_wrapper \
+#     -part $part_name \
+#     -mode out_of_context \
+#     -flatten_hierarchy rebuilt
+Command: synth_design -top qspi_xip_kv260_wrapper -part xck26-sfvc784-2LV-c -mode out_of_context -flatten_hierarchy rebuilt
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 13432
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1818.684 ; gain = 209.727
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-10515] begin/end is required for generate-for in this mode of Verilog [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/EF_QSPI_XIP_CTRL.v:132]
+INFO: [Synth 8-6157] synthesizing module 'qspi_xip_kv260_wrapper' [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/kv260_sse200_integration/rtl/qspi_xip_kv260_wrapper.v:30]
+INFO: [Synth 8-6157] synthesizing module 'IOBUF' [C:/AMDDesignTools/2025.2/Vivado/scripts/rt/data/unisim_comp.v:87566]
+INFO: [Synth 8-6155] done synthesizing module 'IOBUF' (0#1) [C:/AMDDesignTools/2025.2/Vivado/scripts/rt/data/unisim_comp.v:87566]
+INFO: [Synth 8-6157] synthesizing module 'EF_QSPI_XIP_CTRL_AHBL' [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/bus_wrappers/EF_QSPI_XIP_CTRL_AHBL.v:47]
+	Parameter NUM_LINES bound to: 16 - type: integer 
+	Parameter LINE_SIZE bound to: 32 - type: integer 
+	Parameter RESET_CYCLES bound to: 999 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/bus_wrappers/EF_QSPI_XIP_CTRL_AHBL.v:125]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/bus_wrappers/EF_QSPI_XIP_CTRL_AHBL.v:144]
+INFO: [Synth 8-6157] synthesizing module 'DMC' [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/DMC.v:25]
+	Parameter NUM_LINES bound to: 16 - type: integer 
+	Parameter LINE_SIZE bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'DMC' (0#1) [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/DMC.v:25]
+INFO: [Synth 8-6157] synthesizing module 'EF_QSPI_XIP_CTRL' [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/EF_QSPI_XIP_CTRL.v:224]
+	Parameter NUM_LINES bound to: 16 - type: integer 
+	Parameter LINE_SIZE bound to: 32 - type: integer 
+	Parameter RESET_CYCLES bound to: 999 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'FLASH_READER_QSPI' [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/EF_QSPI_XIP_CTRL.v:32]
+	Parameter LINE_SIZE bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'FLASH_READER_QSPI' (0#1) [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/EF_QSPI_XIP_CTRL.v:32]
+INFO: [Synth 8-6157] synthesizing module 'FLASH_RESET' [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/EF_QSPI_XIP_CTRL.v:142]
+	Parameter RESET_CYCLES bound to: 999 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'FLASH_RESET' (0#1) [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/EF_QSPI_XIP_CTRL.v:142]
+INFO: [Synth 8-6155] done synthesizing module 'EF_QSPI_XIP_CTRL' (0#1) [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/EF_QSPI_XIP_CTRL.v:224]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/bus_wrappers/EF_QSPI_XIP_CTRL_AHBL.v:196]
+INFO: [Synth 8-6155] done synthesizing module 'EF_QSPI_XIP_CTRL_AHBL' (0#1) [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/bus_wrappers/EF_QSPI_XIP_CTRL_AHBL.v:47]
+INFO: [Synth 8-6155] done synthesizing module 'qspi_xip_kv260_wrapper' (0#1) [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/kv260_sse200_integration/rtl/qspi_xip_kv260_wrapper.v:30]
+WARNING: [Synth 8-3848] Net rst_din in module/entity EF_QSPI_XIP_CTRL does not have driver. [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/EF_QSPI_XIP_CTRL.v:258]
+WARNING: [Synth 8-6014] Unused sequential element last_HSEL_reg was removed.  [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/bus_wrappers/EF_QSPI_XIP_CTRL_AHBL.v:102]
+WARNING: [Synth 8-6014] Unused sequential element last_HWRITE_reg was removed.  [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/bus_wrappers/EF_QSPI_XIP_CTRL_AHBL.v:104]
+WARNING: [Synth 8-6014] Unused sequential element last_HTRANS_reg was removed.  [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/bus_wrappers/EF_QSPI_XIP_CTRL_AHBL.v:105]
+WARNING: [Synth 8-6014] Unused sequential element last_valid_reg was removed.  [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/hdl/rtl/bus_wrappers/EF_QSPI_XIP_CTRL_AHBL.v:106]
+WARNING: [Synth 8-3917] design qspi_xip_kv260_wrapper has port HRESP driven by constant 0
+WARNING: [Synth 8-7129] Port din[3] in module FLASH_RESET is either unconnected or has no load
+WARNING: [Synth 8-7129] Port din[2] in module FLASH_RESET is either unconnected or has no load
+WARNING: [Synth 8-7129] Port din[1] in module FLASH_RESET is either unconnected or has no load
+WARNING: [Synth 8-7129] Port din[0] in module FLASH_RESET is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[1] in module DMC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port A[0] in module DMC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HTRANS[0] in module EF_QSPI_XIP_CTRL_AHBL is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HWRITE in module EF_QSPI_XIP_CTRL_AHBL is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HADDR[31] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HADDR[30] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HADDR[29] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HADDR[28] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HADDR[27] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HADDR[26] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HADDR[25] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HADDR[24] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1952.188 ; gain = 343.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1952.188 ; gain = 343.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1952.188 ; gain = 343.230
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1952.188 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 4 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/kv260_sse200_integration/constraints/qspi_xip_timing_ooc.xdc]
+Finished Parsing XDC File [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/kv260_sse200_integration/constraints/qspi_xip_timing_ooc.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2043.375 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 4 instances were transformed.
+  IOBUF => IOBUF (IBUFCTRL, INBUF, OBUFT): 4 instances
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 2043.375 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2043.375 ; gain = 434.418
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xck26-sfvc784-2LV-c
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2043.375 ; gain = 434.418
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2043.375 ; gain = 434.418
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'EF_QSPI_XIP_CTRL_AHBL'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              001 |                               00
+                    WAIT |                              010 |                               01
+                      RW |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'EF_QSPI_XIP_CTRL_AHBL'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2043.375 ; gain = 434.418
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   10 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 2     
+	               24 Bit    Registers := 1     
+	               12 Bit    Registers := 1     
+	                8 Bit    Registers := 33    
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 28    
++---Muxes : 
+	   8 Input   32 Bit        Muxes := 1     
+	   2 Input   24 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 4     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 27    
+	   3 Input    1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1248 (col length:96)
+BRAMs: 288 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6904] The RAM "qspi_xip_kv260_wrapper/u_qspi_xip_ahbl/CACHE/LINES_reg" of size (depth=16 x width=256) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+WARNING: [Synth 8-3917] design qspi_xip_kv260_wrapper has port HRESP driven by constant 0
+WARNING: [Synth 8-7129] Port HADDR[31] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HADDR[30] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HADDR[29] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HADDR[28] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HADDR[27] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HADDR[26] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HADDR[25] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port HADDR[24] in module qspi_xip_kv260_wrapper is either unconnected or has no load
+INFO: [Synth 8-6904] The RAM "qspi_xip_kv260_wrapper/u_qspi_xip_ahbl/CACHE/LINES_reg" of size (depth=16 x width=256) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2056.848 ; gain = 447.891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++-----------------------+---------------------------------+-----------+----------------------+-----------------+
+|Module Name            | RTL Object                      | Inference | Size (Depth x Width) | Primitives      | 
++-----------------------+---------------------------------+-----------+----------------------+-----------------+
+|qspi_xip_kv260_wrapper | u_qspi_xip_ahbl/CACHE/TAGS_reg  | Implied   | 16 x 15              | RAM16X1S x 15   | 
+|qspi_xip_kv260_wrapper | u_qspi_xip_ahbl/CACHE/LINES_reg | Implied   | 16 x 256             | RAM16X1S x 256  | 
++-----------------------+---------------------------------+-----------+----------------------+-----------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 2692.078 ; gain = 1083.121
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:28 ; elapsed = 00:00:30 . Memory (MB): peak = 2768.969 ; gain = 1160.012
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++-----------------------+---------------------------------+-----------+----------------------+-----------------+
+|Module Name            | RTL Object                      | Inference | Size (Depth x Width) | Primitives      | 
++-----------------------+---------------------------------+-----------+----------------------+-----------------+
+|qspi_xip_kv260_wrapper | u_qspi_xip_ahbl/CACHE/TAGS_reg  | Implied   | 16 x 15              | RAM16X1S x 15   | 
+|qspi_xip_kv260_wrapper | u_qspi_xip_ahbl/CACHE/LINES_reg | Implied   | 16 x 256             | RAM16X1S x 256  | 
++-----------------------+---------------------------------+-----------+----------------------+-----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 2768.969 ; gain = 1160.012
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2963.398 ; gain = 1354.441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2963.398 ; gain = 1354.441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2963.398 ; gain = 1354.441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2963.398 ; gain = 1354.441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2963.398 ; gain = 1354.441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2963.398 ; gain = 1354.441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |LUT1     |     3|
+|2     |LUT2     |    20|
+|3     |LUT3     |    40|
+|4     |LUT4     |     7|
+|5     |LUT5     |    20|
+|6     |LUT6     |   188|
+|7     |MUXF7    |    36|
+|8     |RAM16X1S |   271|
+|9     |FDCE     |    85|
+|10    |FDPE     |     8|
+|11    |FDRE     |   288|
+|12    |IOBUF    |     4|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2963.398 ; gain = 1354.441
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 9 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:22 ; elapsed = 00:00:28 . Memory (MB): peak = 2963.398 ; gain = 1263.254
+Synthesis Optimization Complete : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 2963.398 ; gain = 1354.441
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2963.398 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 311 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/kv260_sse200_integration/constraints/qspi_xip_timing_ooc.xdc]
+Finished Parsing XDC File [C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/kv260_sse200_integration/constraints/qspi_xip_timing_ooc.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2963.398 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 275 instances were transformed.
+  IOBUF => IOBUF (IBUFCTRL, INBUF, OBUFT): 4 instances
+  RAM16X1S => RAM32X1S (RAMS32): 271 instances
+
+Synth Design complete | Checksum: 183eaf0c
+INFO: [Common 17-83] Releasing license: Synthesis
+38 Infos, 32 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 2963.398 ; gain = 2437.613
+# report_utilization        -file [file join $out_dir utilization.rpt]
+# report_timing_summary     -file [file join $out_dir timing_summary.rpt] -max_paths 10
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "HCLK" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 3539.387 ; gain = 575.988
+# check_timing              -verbose -file [file join $out_dir check_timing.rpt]
+# report_clocks             -file [file join $out_dir clocks.rpt]
+# report_clock_interaction  -file [file join $out_dir clock_interaction.rpt]
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+# report_methodology        -file [file join $out_dir methodology.rpt]
+Command: report_methodology -file C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/kv260_sse200_integration/ooc_reports/methodology.rpt
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [DRC 23-133] Running Methodology with 2 threads
+WARNING: [DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.
+INFO: [Vivado_Tcl 2-1520] The results of Report Methodology are in file C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/kv260_sse200_integration/ooc_reports/methodology.rpt.
+report_methodology completed successfully
+# report_drc                -file [file join $out_dir drc.rpt]
+Command: report_drc -file C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/kv260_sse200_integration/ooc_reports/drc.rpt
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2025.2/Vivado/data/ip'.
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [DRC 23-27] Running DRC with 2 threads
+WARNING: [DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/kv260_sse200_integration/ooc_reports/drc.rpt.
+report_drc completed successfully
+# write_checkpoint -force [file join $out_dir qspi_xip_kv260_wrapper_ooc.dcp]
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 3539.387 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/kv260_sse200_integration/ooc_reports/qspi_xip_kv260_wrapper_ooc.dcp' has been generated.
+# puts "=== OOC Synthesis COMPLETE. Reports written to: $out_dir ==="
+=== OOC Synthesis COMPLETE. Reports written to: C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/kv260_sse200_integration/ooc_reports ===
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 22 11:15:27 2026...

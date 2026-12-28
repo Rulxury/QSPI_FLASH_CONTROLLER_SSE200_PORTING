@@ -1,0 +1,53 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date              : Tue Dec 22 11:15:24 2026
+| Host              : F16 running 64-bit major release  (build 9200)
+| Command           : report_clocks -file C:/Users/rulxu/Downloads/EF_QSPI_XIP_CTRL_main_fixed/EF_QSPI_XIP_CTRL-main/kv260_sse200_integration/ooc_reports/clocks.rpt
+| Design            : qspi_xip_kv260_wrapper
+| Device            : xck26-sfvc784
+| Speed File        : -2LV  PRODUCTION 1.30 05-15-2022
+| Design State      : Synthesized
+| Temperature Grade : C
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Report
+
+
+Attributes
+  P: Propagated
+  G: Generated
+  A: Auto-derived
+  R: Renamed
+  V: Virtual
+  I: Inverted
+  S: Pin phase-shifted with Latency mode
+
+Clock     Period(ns)  Waveform(ns)    Attributes  Sources
+HCLK      20.000      {0.000 10.000}  P           {HCLK}
+QSPI_SCK  40.000      {0.000 20.000}  P,G         {qspi_sck}
+
+
+====================================================
+Generated Clocks
+====================================================
+
+Generated Clock     : QSPI_SCK
+Master Source       : HCLK
+Master Clock        : HCLK
+Divide By           : 2
+Generated Sources   : {qspi_sck}
+
+
+
+====================================================
+User Uncertainty
+====================================================
+
+
+
+====================================================
+User Jitter
+====================================================
+
+
